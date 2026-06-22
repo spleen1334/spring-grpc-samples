@@ -1,0 +1,28 @@
+# Java/Maven/Gradle
+target/
+build/
+.gradle/
+*.class
+
+# Native image output
+grpc-server/target/
+grpc-client/target/
+grpc-tomcat/target/
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+
+# Local config/secrets
+.env
+.env.*
+!.env.example
+
+# OS/logs
+.DS_Store
+**/.DS_Store
+*.log
